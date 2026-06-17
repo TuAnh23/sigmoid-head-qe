@@ -34,3 +34,7 @@ The main components of the pipeline are:
 
 - `run.sh`  
   Example script demonstrating the full pipeline.
+
+## Sigmoid Head checkpoints and usages on Huggingface:
+- [SigmoidHead-TowerInstruct-7B-v0.2](https://huggingface.co/tuanh23/SigmoidHead-TowerInstruct-7B-v0.2)
+- [SigmoidHead-OLMo-2-0425-1B-SFT](https://huggingface.co/tuanh23/SigmoidHead-OLMo-2-0425-1B-SFT)
